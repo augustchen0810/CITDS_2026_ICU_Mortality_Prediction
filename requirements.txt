@@ -1,0 +1,12 @@
+# Versions used in Colab to produce the saved models and all reported results.
+# scikit-learn and xgboost in particular must match to load the .pkl files cleanly.
+pandas==2.2.2
+numpy==2.0.2
+scikit-learn==1.6.1
+xgboost==3.3.0
+shap==0.52.0
+matplotlib==3.10.0
+joblib==1.5.3
+
+# CDSS prototype only (cdss/app.py); not needed for the notebooks
+streamlit
